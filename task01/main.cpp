@@ -14,6 +14,7 @@ int main() {
 		return -1;
 	}
 
+
 	init_user(matrix, size);
 
 	print("matris:\n");
